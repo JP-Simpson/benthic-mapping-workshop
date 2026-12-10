@@ -11,7 +11,7 @@ A free Colab runtime has about 12 GB of RAM, so each part saves its results to d
 ## IMPORTANT - Google Colab will time out after ~70-90 minutes. 
 If you leave your session idle for too long, you will lose progress.
 
-**If the runtime restarts** (or you come back after a break): run the **Setup** cells below, then jump to the start of the part you were on. Each part reads what it needs from `data/`. Files in `data/` survive *Runtime → Restart session*, but **not** *Disconnect and delete runtime* or an idle timeout. In that case the start of each part downloads a reference copy.
+**If the runtime restarts** (or you come back after a break): run the **Setup** cells, then jump to the start of the part you were on. Each part reads what it needs from `data/`. Files in `data/` survive *Runtime → Restart session*, but **not** *Disconnect and delete runtime* or an idle timeout. In that case the start of each part downloads a reference copy.
 
 
 ## First notebook: Tonga
