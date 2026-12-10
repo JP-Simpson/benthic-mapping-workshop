@@ -33,7 +33,15 @@ First, you need to generate training data. If you are familiar with GIS, use QGI
 
 If you are not familiar with GIS software, you can use a web GIS platform to create training data. I would suggest [geojson.io](http://geojson.io).
 
-Instructions here
+1. Navigate to [geojson.io](http://geojson.io). This is a free online geojson editor.
+2. Add a satellite basemap. Click **Change Basemap** in the top right, then click **+ Add Layer**.
+3. Add Google satellite imagery. Type a **Layer Name** (such as "Google"), then into the **Tile URL Template** copy and paste the following: https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}
+4. Turn the new layer on, then zoom to your area of interest.
+5. After clicking the map, press the `4` key to start drawing a polygon.
+6. Click on the map to draw your polygon. Double click to finish.
+7. In the **Feature Editor** that appears, enter a class value for your polygon: **Name** write `class`, and under **Value** write your benthic cover (such as `seagrass`).
+8. Repeat until you have digitised your training data.
+9. When you're done, click **Export** in the top right. Give your .geojson file a recogniseable name. You can now upload this file to Google Colab to run the next notebook.
 
 ### Running the notebook
 
